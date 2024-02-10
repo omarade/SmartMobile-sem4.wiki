@@ -1,0 +1,11 @@
+# Fellow Female Traveler:
+I worked with GPS and google maps, where I ask the users permission to access their live location [(AndroidManifest)](https://git.fhict.nl/I407846/fellow-female-traveller/-/blob/main/FFT/app/src/main/AndroidManifest.xml#L6-10), [(PermissionFunction)](https://git.fhict.nl/I407846/fellow-female-traveller/-/blob/main/FFT/app/src/main/java/nl/fontys/fft/activities/FindHostActivity.kt#L197-213).
+When the permission is granted I access the user's location [(here)](https://git.fhict.nl/I407846/fellow-female-traveller/-/blob/main/FFT/app/src/main/java/nl/fontys/fft/activities/FindHostActivity.kt#L119-126), and show it live on the map.
+The user can also click on the map to select locations [(here)](https://git.fhict.nl/I407846/fellow-female-traveller/-/blob/main/FFT/app/src/main/java/nl/fontys/fft/activities/FindHostActivity.kt#L107-117) and  the city name will get filled in automatically in the search bar.
+When a city is selected either via the map or the search bar, the view of the map will animate to the location and zoom to the city level [(here)](https://git.fhict.nl/I407846/fellow-female-traveller/-/blob/main/FFT/app/src/main/java/nl/fontys/fft/activities/FindHostActivity.kt#L131-141)  
+
+# Photo App:  
+A simple application where the user can take photos and save them in the gallery.
+First I add permissions to access the camera and storage to read and write [(AndroidManifest)](https://git.fhict.nl/I407846/smartmovile-sem4/-/blob/main/Android/PhotoApp/app/src/main/AndroidManifest.xml#L6-8)  
+When the user clicks the camera button I ask for permission [(here)](https://git.fhict.nl/I407846/smartmovile-sem4/-/blob/main/Android/PhotoApp/app/src/main/java/nl/fontys/photoapp/MainActivity.kt#L80-86)  
+After taking the photo, it will be displayed in the app [(here)](https://git.fhict.nl/I407846/smartmovile-sem4/-/blob/main/Android/PhotoApp/app/src/main/java/nl/fontys/photoapp/MainActivity.kt#L62-71), and the user can choose to save it to gallery [(here)](https://git.fhict.nl/I407846/smartmovile-sem4/-/blob/main/Android/PhotoApp/app/src/main/java/nl/fontys/photoapp/MainActivity.kt#L98-106) after granting the permission [(here)](https://git.fhict.nl/I407846/smartmovile-sem4/-/blob/main/Android/PhotoApp/app/src/main/java/nl/fontys/photoapp/MainActivity.kt#L88-94)
